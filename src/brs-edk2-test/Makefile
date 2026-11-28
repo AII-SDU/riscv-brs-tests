@@ -91,6 +91,13 @@ brs-edk2-test:
 	mkdir -p RISCV64_SCT/SCT/Dependency/EfiCompliantBBTest
 	mkdir -p RISCV64_SCT/SCT/Sequence
 	cp -r Build/UefiSct/${BRS_EDK2_TEST_UEFI_BUILD_MODE}_${BRS_EDK2_TEST_UEFI_TOOLCHAIN}/SctPackageRISCV64/RISCV64/* RISCV64_SCT/SCT/
+	mkdir -p RISCV64_SCT/SCT/Data
+	printf '%s\r\n' \
+	    '[Configuration Data]' \
+	    'Revision = 0x00010000' \
+	    'BiosId = UEFI v2.7' \
+	    'ConfigurationNumber = 0' \
+	    > RISCV64_SCT/SCT/Data/Config.ini
 	cp SctPkg/BRS/EfiCompliant_BRSI.ini RISCV64_SCT/SCT/Dependency/EfiCompliantBBTest/EfiCompliant.ini
 	cp SctPkg/BRS/BRSI_manual.seq       RISCV64_SCT/SCT/Sequence/BRSI_manual.seq
 	cp SctPkg/BRS/BRSI_extd_run.seq     RISCV64_SCT/SCT/Sequence/BRSI_extd_run.seq
