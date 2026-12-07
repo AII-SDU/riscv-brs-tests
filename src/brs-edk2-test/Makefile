@@ -75,7 +75,7 @@ brs-edk2-test:
 	cp ../config/BRSI_manual.seq            uefi-sct/SctPkg/BRS/
 	cp ../config/BRSI_extd_run.seq          uefi-sct/SctPkg/BRS/
 	cp ../config/RiscvUefiProtocol.seq      uefi-sct/SctPkg/BRS/
-	cp ../config/kexuan.seq                  uefi-sct/SctPkg/BRS/
+	cp ../config/kexuan.seq                 uefi-sct/SctPkg/BRS/
 	cp ../config/EfiCompliant_BRSI.ini      uefi-sct/SctPkg/BRS/
 
 	@echo "Compiling EDK2-Test..."
